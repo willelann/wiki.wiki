@@ -1,5 +1,5 @@
  
-d-dir rwx-u rwx-g rwx-a 
+d-dir rwx-u(7) rwx-g (5)rwx-a 
 read user
 write group
 executable all
